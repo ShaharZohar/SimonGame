@@ -18,3 +18,7 @@ This project aims to provide a basic, functional Simon game experience. The app 
 
 https://github.com/user-attachments/assets/1b002e5f-c60b-43e0-9f45-ce9591314448
 
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
